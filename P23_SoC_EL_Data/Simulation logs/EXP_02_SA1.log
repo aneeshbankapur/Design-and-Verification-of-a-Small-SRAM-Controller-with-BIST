@@ -1,0 +1,39 @@
+================================================
+       SRAM CONTROLLER WITH BIST
+================================================
+Experiment ID       : EXP_02_SA1
+Fault Model          : STUCK-AT DATA FAULT
+
+---------- FAULT CONFIGURATION ----------
+FAULT_ENABLE              = 1
+FAULT_ADDR                = 2
+FAULT_BIT                 = 3
+FAULT_VALUE               = 1
+TRANSITION_FAULT_ENABLE   = 0
+TRANSITION_FAULT_TYPE     = 0
+ADDRESS_FAULT_ENABLE      = 0
+ALIAS_ADDR                = 3
+ADDR_STUCK_FAULT_ENABLE   = 0
+ADDR_STUCK_BIT            = 0
+ADDR_STUCK_VALUE          = 1
+COUPLING_FAULT_ENABLE     = 0
+AGGRESSOR_ADDR            = 1
+VICTIM_ADDR               = 2
+-----------------------------------------
+Expected fault            = 1
+Expected failure address  = 2
+
+========== EXPERIMENT RESULTS ==========
+March operations          = 40
+Operation count check     = PASS
+Actual failure address    = 2
+Fault detection check     = PASS
+Injected fault detected at expected address
+BIST completion status    = PASS
+
+========== FINAL SUMMARY ==========
+Experiment ID             : EXP_02_SA1
+PASS COUNT                : 3
+FAIL COUNT                : 0
+OVERALL EXPERIMENT RESULT : PASS
+===================================
